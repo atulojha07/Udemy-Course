@@ -21,10 +21,6 @@ Data Analysis: Customer, policy, premium, and claim analysis.
 
 Data Visualization: Interactive Power BI dashboard.
 
-## Dashboard Preview
-
-![Insurance Dashboard](Screenshots/dashboard-overview.png)
-
 ## Key Performance Indicators (KPIs)
 
 The dashboard includes three major KPIs:
